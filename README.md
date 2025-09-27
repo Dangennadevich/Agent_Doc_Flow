@@ -1,0 +1,1 @@
+Проект по реализации агентной системы, точнее workflow пайплайна при помощи LLM, VLM, Workflow Graph, Structure output.
